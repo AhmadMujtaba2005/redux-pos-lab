@@ -1,16 +1,92 @@
-# React + Vite
+# Redux POS Lab 🛒
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A Point of Sale (POS) application built with **React.js** and **Redux** to demonstrate state management in a modern frontend application. This project simulates a basic POS system where users can manage products, add items to a cart, and perform sales-related operations.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* Display product listings
+* Add products to cart
+* Remove products from cart
+* Update item quantities
+* Calculate total bill dynamically
+* Centralized state management using Redux
+* Responsive and interactive user interface
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React.js
+* Redux
+* JavaScript (ES6+)
+* HTML5
+* CSS3
 
-## Expanding the ESLint configuration
+## 📁 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+redux-pos-lab/
+├── src/
+│   ├── components/
+│   ├── redux/
+│   ├── pages/
+│   ├── App.jsx
+│   └── main.jsx
+├── public/
+├── package.json
+└── README.md
+```
+
+## 🚀 Installation
+
+### Clone the repository
+
+```bash
+git clone https://github.com/AhmadMujtaba2005/redux-pos-lab.git
+```
+
+### Navigate to the project directory
+
+```bash
+cd redux-pos-lab
+```
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Run the development server
+
+```bash
+npm run dev
+```
+
+## 🎯 Learning Outcomes
+
+This project helped me practice:
+
+* Redux state management
+* React component architecture
+* Managing global application state
+* Event handling in React
+* Building interactive frontend applications
+* Cart and billing logic implementation
+
+## 📸 Screenshots
+
+Add screenshots of:
+
+* Product Listing Page
+* Shopping Cart
+* Billing Section
+
+## 👨‍💻 Author
+
+**Ahmad Mujtaba**
+
+* GitHub: https://github.com/AhmadMujtaba2005
+* LinkedIn: https://www.linkedin.com/in/ahmad-mujtaba-m042
+
+---
+
+⭐ Feel free to fork, explore, and contribute!
